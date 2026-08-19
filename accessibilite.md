@@ -29,25 +29,16 @@ Dans l'exemple précédent, le balancement du vinyl pourra être désactivé sel
 }
 ```
 
-Tu trouveras plus d'explications sur la _media query_ `prefers-reduced-motion` en lisant la documentation MDN : https://developer.mozilla.org/fr/docs/Web/CSS/@media/prefers-reduced-motion
+Tu trouveras plus d'explications sur la _media query_ `prefers-reduced-motion` en lisant la documentation MDN : [https://developer.mozilla.org/fr/docs/Web/CSS/@media/prefers-reduced-motion](https://developer.mozilla.org/fr/docs/Web/CSS/@media/prefers-reduced-motion)
 
 
-Pour tester un tel réglage :
-- **Chromium** (Chrome, Edge, Brave…) : **Dev tools > More tools > Rendering**
-
+>**Pour tester un tel réglage** :
+>- **Chromium** (Chrome, Edge, Brave…) : **Dev tools > More tools > Rendering**
 ![Simuler la fonctionnalité CSS prefers-reduce-motion](images/prefers-reduced-motion-chromium.png)
-
-- **Firefox** :
+>- **Firefox** :
   1. Taper `about:config` dans la barre d'adresse.
   2. Chercher `ui.prefersReducedMotion`.
   3. Régler la valeur sur `1` pour activer reduce.
-- **Safari** : Utiliser la configuration de macOS et iOS.
-
+>- **Safari** : Utiliser la configuration de macOS et iOS.
 {:.alert-info}
 
-## Résumé
-
-* Tu peux utiliser les **animations CSS** pour animer les éléments de ton site
-* Tu peux utiliser **CSS transform** pour changer la manière dont est rendu un élément (modification de l'échelle, de l'inclinaison, etc)
-* Il y a deux façons d'animer les éléments : **Transition ou Animation**
-* Reste vigilant en évitant les animations ou effets de flash qui rendraient l'interface inaccessible et pense à prendre en compte les réglages de l'utilisateur avec le _media query_ `prefers-reduced-motion`
